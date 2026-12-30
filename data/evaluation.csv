@@ -1,0 +1,51 @@
+query,kind,expected
+arroser un monstera,mots exacts,/guides/arroser-monstera|/guides/frequence-arrosage-monstera
+feuilles jaunes,mots exacts,/guides/feuilles-jaunes|/guides/pourquoi-feuilles-jaunissent
+faire refleurir une orchidée,mots exacts,/guides/refleurir-orchidee
+engrais liquide plantes vertes,mots exacts,/guides/engrais-plantes-vertes|/boutique/engrais
+moucherons terreau,mots exacts,/guides/moucherons-terreau
+plantes sans danger pour les chats,mots exacts,/guides/plantes-sans-danger-chat
+bouturer un pothos,mots exacts,/guides/bouturer-pothos
+livraison délais,mots exacts,/infos/livraison
+pots percés,mots exacts,/boutique/pots
+ficus perd ses feuilles,mots exacts,/guides/ficus-perd-feuilles
+jaunissement des feuilles,autre forme,/guides/feuilles-jaunes|/guides/pourquoi-feuilles-jaunissent
+bouturage du pothos,autre forme,/guides/bouturer-pothos
+floraison orchidée,autre forme,/guides/refleurir-orchidee
+élimination des cochenilles,autre forme,/guides/cochenilles
+nourriture pour plantes vertes,autre forme,/guides/engrais-plantes-vertes
+humidifier l'air de la pièce,autre forme,/guides/humidite-air
+enroulement feuilles calathea,autre forme,/guides/calathea-bords-bruns
+livrer une plante,autre forme,/infos/livraison
+rembourser plante cassée,autre forme,/infos/plante-abimee
+tuteurer un monstera,autre forme,/guides/entretien-monstera
+arroser monsterra,faute de frappe,/guides/arroser-monstera|/guides/frequence-arrosage-monstera
+refleurir orchydée,faute de frappe,/guides/refleurir-orchidee
+moucheron tereau,faute de frappe,/guides/moucherons-terreau
+éliminer cochenile,faute de frappe,/guides/cochenilles
+bouturer potos,faute de frappe,/guides/bouturer-pothos
+calatéa bords bruns,faute de frappe,/guides/calathea-bords-bruns
+rampoter une plante,faute de frappe,/guides/comment-rempoter|/guides/quand-rempoter
+fikus perd feuilles,faute de frappe,/guides/ficus-perd-feuilles
+angrais plante verte,faute de frappe,/guides/engrais-plantes-vertes|/boutique/engrais
+arosage cactus,faute de frappe,/guides/arroser-cactus
+"mon monstera a des taches brunes et le terreau sent le moisi, est-ce que je l'arrose trop ?",question longue,/guides/arroser-monstera|/guides/frequence-arrosage-monstera
+"je pars deux semaines en août, comment faire pour que mes plantes aient assez d'eau ?",question longue,/guides/arrosage-vacances
+quelle plante verte mettre dans un couloir sans fenêtre où il fait sombre ?,question longue,/guides/plantes-piece-sombre
+"mon chat a mangé une feuille de lys, que dois-je faire ?",question longue,/guides/plantes-sans-danger-chat
+"j'ai reçu ma commande et une tige est cassée, comment être remboursé ?",question longue,/infos/plante-abimee
+"il y a de petits amas blancs et cotonneux sous les feuilles, qu'est-ce que c'est ?",question longue,/guides/cochenilles
+"mon orchidée n'a plus de fleurs depuis des mois, où faut-il couper la tige ?",question longue,/guides/refleurir-orchidee
+"les racines sortent par les trous du pot, est-ce le moment de changer de pot ?",question longue,/guides/quand-rempoter
+quelle eau utiliser pour que les pointes de mon calathea ne deviennent pas brunes ?,question longue,/guides/calathea-bords-bruns
+combien de fois faut-il arroser un cactus en hiver ?,question longue,/guides/arroser-cactus
+petites mouches noires dans la terre,synonyme,/guides/moucherons-terreau
+végétaux inoffensifs pour félins,synonyme,/guides/plantes-sans-danger-chat
+garder ses plantes en vie pendant les congés,synonyme,/guides/arrosage-vacances
+parasites blancs sur la tige,synonyme,/guides/cochenilles
+quand vais-je recevoir mon achat,synonyme,/infos/livraison
+fertilisant pour plantes d'appartement,synonyme,/guides/engrais-plantes-vertes|/boutique/engrais
+dupliquer gratuitement une plante,synonyme,/guides/bouturer-pothos
+arbuste qui se dégarnit,synonyme,/guides/ficus-perd-feuilles
+atmosphère desséchée en hiver,synonyme,/guides/humidite-air
+substrat aéré pour plantes d'appartement,synonyme,/guides/terreau-drainage

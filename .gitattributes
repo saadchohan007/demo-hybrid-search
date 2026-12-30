@@ -1,0 +1,2 @@
+# The sample pages are data, not code: keep them out of GitHub's language statistics.
+data/** linguist-documentation
